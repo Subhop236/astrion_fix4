@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="ASTRION">
+  <rect width="128" height="128" rx="24" fill="#F4F0E6"/>
+  <g fill="none" stroke="#213C72" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M38 108 C 13 78, 21 36, 55 25" stroke-width="5"/>
+    <path d="M36 116 L 64 49 L 92 116" stroke-width="6.8" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <path d="M49 116 L 64 72 L 79 116" stroke-width="5.4" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <path d="M30 107 C 55 101, 88 86, 117 61" stroke-width="4.8"/>
+  </g>
+  <path d="M64 1 L68.5 14 L79 19 L68.5 24 L64 37 L59.5 24 L49 19 L59.5 14 Z" fill="#213C72"/>
+  <path d="M125 52 A 8 8 0 1 1 113 62 A 6.2 6.2 0 1 0 125 52 Z" fill="#213C72"/>
+  <g fill="#213C72">
+    <circle cx="52" cy="122" r="2"/>
+    <circle cx="60" cy="125" r="2.5"/>
+    <circle cx="68.5" cy="127" r="3.7"/>
+    <circle cx="77" cy="125" r="2.5"/>
+    <circle cx="85" cy="122" r="2"/>
+    <circle cx="110" cy="105" r="2.3"/>
+    <circle cx="114" cy="93" r="3.2"/>
+  </g>
+</svg>
