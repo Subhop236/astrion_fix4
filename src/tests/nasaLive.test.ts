@@ -27,6 +27,6 @@ describe('NASA live data normalization', () => {
 
   it('rejects when every configured NASA source fails', async () => {
     vi.stubGlobal('fetch', vi.fn(async () => response({}, false)));
-    await expect(fetchNasaLive()).rejects.toThrow('All NASA feeds failed');
+    await expect(fetchNasaLive()).rejects.toThrow(/EONET: HTTP 503.*EPIC: HTTP 503.*DONKI:/);
   });
 });
